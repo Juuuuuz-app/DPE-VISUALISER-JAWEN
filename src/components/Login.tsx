@@ -113,14 +113,6 @@ export default function Login({ onLogin }: LoginProps) {
                 )}
               </Button>
             </form>
-
-            <div className="mt-6 p-4 bg-slate-50 rounded-lg">
-              <p className="text-xs font-medium text-slate-700 mb-2">Comptes de démonstration :</p>
-              <div className="space-y-1 text-xs text-slate-600">
-                <div><strong>Admin :</strong> admin@dpe.fr / admin123</div>
-                <div><strong>User :</strong> user@dpe.fr / user123</div>
-              </div>
-            </div>
           </CardContent>
         </Card>
 
